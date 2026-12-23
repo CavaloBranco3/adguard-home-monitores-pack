@@ -1,0 +1,21 @@
+[Unit]
+Description=AdGuard Home — monitores do painel (pack complementar não oficial)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=@ENV_DIR@/proxy.env
+ExecStart=/usr/bin/python3 @INSTALL_DIR@/proxy/monitores_proxy.py
+Restart=always
+RestartSec=3
+# Roda como root porque lê contadores nftables, cgroup do container e
+# sensores sysfs. Sem shell, sem escrita fora do estado do pack.
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=@INSTALL_DIR@/state
+PrivateTmp=true
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
