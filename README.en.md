@@ -75,3 +75,4 @@ AdGuard Home is a separate GPL-3.0 project by AdGuard.
 Detailed report of what changed and where each part could fit in the
 official codebase: [docs/relatorio-equipe-adguard.md](docs/relatorio-equipe-adguard.md)
 and [docs/relatorio-github-v41.md](docs/relatorio-github-v41.md).
+- **35 languages (v42):** monitor labels follow the language selected in AdGuard Home (same list as v1.0.3) or the browser; unknown languages fall back to English.

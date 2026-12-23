@@ -121,3 +121,4 @@ projeto separado, GPL-3.0, da AdGuard.
 Relatório detalhado do que foi alterado e onde cada parte pode entrar
 no código oficial: [docs/relatorio-equipe-adguard.md](docs/relatorio-equipe-adguard.md)
 e [docs/relatorio-github-v41.md](docs/relatorio-github-v41.md).
+- **35 idiomas (v42):** os textos dos monitores seguem o idioma escolhido no AdGuard Home (mesma lista da v1.0.3) ou do navegador; idioma desconhecido cai no inglês e o português Brasil continua igual.
