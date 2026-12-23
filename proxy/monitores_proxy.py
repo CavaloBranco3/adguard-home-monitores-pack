@@ -166,6 +166,76 @@ SCRIPT = r"""
     }
   }
   function seguro(fn){ try { return fn(); } catch(e) { return null; } }
+
+  /* v42: mesmos 35 idiomas do painel oficial v1.0.3.
+     Segue lang da URL, idioma salvo pelo AdGuard e
+     navegador; desconhecido cai no inglês. PT-BR igual. */
+  var I18N = {"ar": {"adguardUsage": "استخدام AdGuard", "adsBlocked": "إعلانات محظورة", "adultBlocked": "مواقع للبالغين محظورة", "back": "رجوع", "cardSize": "حجم البطاقة", "cores": "الأنوية", "cpuNow": "AdGuard الآن · الخادم {v}", "height": "الارتفاع (بكسل)", "incoming": "الوارد ↓", "max": "الأقصى", "memory": "ذاكرة RAM", "min": "الأدنى", "note": "عرض كل بطاقة وارتفاعها على حدة. الارتفاع بين {amin} و{amax} بكسل، والعرض بين {lmin} و{lmax} بكسل. الافتراضي: ارتفاع {adef} بكسل وعرض العمود.", "outgoing": "الصادر ↑", "processor": "المعالج", "queries": "استعلامات DNS", "reset": "إعادة إلى الافتراضي", "resetDone": "عاد إلى الافتراضي: ارتفاع {adef} بكسل وعرض العمود للكل.", "resetFail": "تعذّرت الإعادة إلى الافتراضي.", "save": "حفظ", "saveFailLogin": "لم يُحفظ. تأكد من تسجيل الدخول.", "saveFailRetry": "لم يُحفظ. حاول مرة أخرى.", "saved": "تم الحفظ! يسري على الصفحة الرئيسية وعلى أي جهاز.", "server": "الخادم", "temperature": "درجة الحرارة", "threatsBlocked": "تهديدات محظورة", "total": "المجموع", "usageNow": "الاستخدام الآن", "warnHeight": "تنبيه: ارتفاع \"{name}\" خارج الحد ({min} إلى {max} بكسل).", "warnWidth": "تنبيه: عرض \"{name}\" خارج الحد ({min} إلى {max} بكسل).", "width": "العرض (بكسل)"}, "be": {"adguardUsage": "выкарыстанне AdGuard", "adsBlocked": "Заблакіраваная рэклама", "adultBlocked": "Заблакіраваныя сайты для дарослых", "back": "Назад", "cardSize": "Памер карткі", "cores": "ядры", "cpuNow": "AdGuard цяпер · сервер {v}", "height": "Вышыня (px)", "incoming": "Уваходны ↓", "max": "макс.", "memory": "Памяць RAM", "min": "мін.", "note": "Шырыня і вышыня кожнай карткі паасобку. Вышыня ад {amin} да {amax} px, шырыня ад {lmin} да {lmax} px. Па змаўчанні: вышыня {adef} px і шырыня слупка.", "outgoing": "Выходны ↑", "processor": "Працэсар", "queries": "Запыты DNS", "reset": "Скінуць да стандарту", "resetDone": "Скінута да стандарту: вышыня {adef} px і шырыня слупка ва ўсіх.", "resetFail": "Не ўдалося скінуць да стандарту.", "save": "Захаваць", "saveFailLogin": "Не захавана. Праверце, ці вы ўвайшлі.", "saveFailRetry": "Не захавана. Паспрабуйце яшчэ.", "saved": "Захавана! Дзейнічае на галоўнай старонцы і на любой прыладзе.", "server": "сервер", "temperature": "тэмпература", "threatsBlocked": "Заблакіраваныя пагрозы", "total": "усяго", "usageNow": "выкарыстанне цяпер", "warnHeight": "Увага: вышыня «{name}» па-за межамі ({min}–{max} px).", "warnWidth": "Увага: шырыня «{name}» па-за межамі ({min}–{max} px).", "width": "Шырыня (px)"}, "bg": {"adguardUsage": "използване от AdGuard", "adsBlocked": "Блокирани реклами", "adultBlocked": "Блокирани сайтове за възрастни", "back": "Назад", "cardSize": "Размер на картата", "cores": "ядра", "cpuNow": "AdGuard сега · сървър {v}", "height": "Височина (px)", "incoming": "Входящ ↓", "max": "макс.", "memory": "Памет RAM", "min": "мин.", "note": "Ширина и височина на всяка карта поотделно. Височина между {amin} и {amax} px, ширина между {lmin} и {lmax} px. По подразбиране: височина {adef} px и ширина на колоната.", "outgoing": "Изходящ ↑", "processor": "Процесор", "queries": "DNS заявки", "reset": "Върни по подразбиране", "resetDone": "Върнато по подразбиране: височина {adef} px и ширина на колоната за всички.", "resetFail": "Не се върна по подразбиране.", "save": "Запази", "saveFailLogin": "Не е запазено. Проверете дали сте влезли.", "saveFailRetry": "Не е запазено. Опитайте отново.", "saved": "Запазено! Важи за началната страница и всяко устройство.", "server": "сървър", "temperature": "температура", "threatsBlocked": "Блокирани заплахи", "total": "общо", "usageNow": "използване сега", "warnHeight": "Внимание: височината на „{name}“ е извън лимита ({min}–{max} px).", "warnWidth": "Внимание: ширината на „{name}“ е извън лимита ({min}–{max} px).", "width": "Ширина (px)"}, "cs": {"adguardUsage": "využití AdGuardu", "adsBlocked": "Blokované reklamy", "adultBlocked": "Blokované weby pro dospělé", "back": "Zpět", "cardSize": "Velikost karty", "cores": "jádra", "cpuNow": "AdGuard nyní · server {v}", "height": "Výška (px)", "incoming": "Příchozí ↓", "max": "max.", "memory": "Paměť RAM", "min": "min.", "note": "Šířka a výška každé karty zvlášť. Výška {amin}–{amax} px, šířka {lmin}–{lmax} px. Výchozí: výška {adef} px a šířka sloupce.", "outgoing": "Odchozí ↑", "processor": "Procesor", "queries": "Dotazy DNS", "reset": "Obnovit výchozí", "resetDone": "Obnoveno výchozí: výška {adef} px a šířka sloupce u všech.", "resetFail": "Výchozí nastavení se nepodařilo obnovit.", "save": "Uložit", "saveFailLogin": "Neuloženo. Zkontrolujte přihlášení.", "saveFailRetry": "Neuloženo. Zkuste to znovu.", "saved": "Uloženo! Platí na domovské stránce i na jakémkoli zařízení.", "server": "server", "temperature": "teplota", "threatsBlocked": "Blokované hrozby", "total": "celkem", "usageNow": "využití nyní", "warnHeight": "Upozornění: výška „{name}“ je mimo limit ({min}–{max} px).", "warnWidth": "Upozornění: šířka „{name}“ je mimo limit ({min}–{max} px).", "width": "Šířka (px)"}, "da": {"adguardUsage": "AdGuards forbrug", "adsBlocked": "Blokerede annoncer", "adultBlocked": "Blokerede voksenwebsteder", "back": "Tilbage", "cardSize": "Kortstørrelse", "cores": "kerner", "cpuNow": "AdGuard nu · server {v}", "height": "Højde (px)", "incoming": "Indgående ↓", "max": "maks.", "memory": "RAM-hukommelse", "min": "min.", "note": "Bredde og højde for hvert kort for sig. Højde mellem {amin} og {amax} px, bredde mellem {lmin} og {lmax} px. Standard: højde {adef} px og kolonnebredde.", "outgoing": "Udgående ↑", "processor": "Processor", "queries": "DNS-forespørgsler", "reset": "Nulstil til standard", "resetDone": "Nulstillet til standard: højde {adef} px og kolonnebredde for alle.", "resetFail": "Kunne ikke nulstille til standard.", "save": "Gem", "saveFailLogin": "Ikke gemt. Tjek, at du er logget ind.", "saveFailRetry": "Ikke gemt. Prøv igen.", "saved": "Gemt! Gælder på forsiden og alle enheder.", "server": "server", "temperature": "temperatur", "threatsBlocked": "Blokerede trusler", "total": "i alt", "usageNow": "forbrug nu", "warnHeight": "Advarsel: højden på \"{name}\" er uden for grænsen ({min}–{max} px).", "warnWidth": "Advarsel: bredden på \"{name}\" er uden for grænsen ({min}–{max} px).", "width": "Bredde (px)"}, "de": {"adguardUsage": "AdGuard-Nutzung", "adsBlocked": "Blockierte Werbung", "adultBlocked": "Blockierte Erwachsenen-Websites", "back": "Zurück", "cardSize": "Kartengröße", "cores": "Kerne", "cpuNow": "AdGuard jetzt · Server {v}", "height": "Höhe (px)", "incoming": "Eingehend ↓", "max": "Max.", "memory": "Arbeitsspeicher (RAM)", "min": "Min.", "note": "Breite und Höhe jeder Karte einzeln. Höhe zwischen {amin} und {amax} px, Breite zwischen {lmin} und {lmax} px. Standard: Höhe {adef} px und Spaltenbreite.", "outgoing": "Ausgehend ↑", "processor": "Prozessor", "queries": "DNS-Anfragen", "reset": "Auf Standard zurücksetzen", "resetDone": "Auf Standard zurückgesetzt: Höhe {adef} px und Spaltenbreite bei allen.", "resetFail": "Zurücksetzen auf Standard fehlgeschlagen.", "save": "Speichern", "saveFailLogin": "Nicht gespeichert. Prüfen Sie, ob Sie angemeldet sind.", "saveFailRetry": "Nicht gespeichert. Bitte erneut versuchen.", "saved": "Gespeichert! Gilt auf der Startseite und auf jedem Gerät.", "server": "Server", "temperature": "Temperatur", "threatsBlocked": "Blockierte Bedrohungen", "total": "gesamt", "usageNow": "Nutzung jetzt", "warnHeight": "Achtung: Höhe von „{name}“ außerhalb des Limits ({min}–{max} px).", "warnWidth": "Achtung: Breite von „{name}“ außerhalb des Limits ({min}–{max} px).", "width": "Breite (px)"}, "en": {"adguardUsage": "AdGuard usage", "adsBlocked": "Blocked ads", "adultBlocked": "Adult websites blocked", "back": "Back", "cardSize": "Card size", "cores": "cores", "cpuNow": "AdGuard now · server {v}", "height": "Height (px)", "incoming": "incoming", "max": "max", "memory": "Memory", "min": "min", "note": "Width and height of each card, separately. Height between {amin} and {amax} px, width between {lmin} and {lmax} px. Default: height {adef} px and column width.", "outgoing": "outgoing", "processor": "Processor", "queries": "DNS queries", "reset": "Reset to default", "resetDone": "Reset to default: height {adef} px and column width on all cards.", "resetFail": "Could not reset to default.", "save": "Save", "saveFailLogin": "Not saved. Check you are logged in.", "saveFailRetry": "Not saved. Try again.", "saved": "Saved! Applies on the home page and any device.", "server": "server", "temperature": "temperature", "threatsBlocked": "Threats blocked", "total": "total", "usageNow": "current usage", "warnHeight": "Warning: height of \"{name}\" is outside the limit ({min} to {max} px).", "warnWidth": "Warning: width of \"{name}\" is outside the limit ({min} to {max} px).", "width": "Width (px)"}, "es": {"adguardUsage": "uso de AdGuard", "adsBlocked": "Anuncios bloqueados", "adultBlocked": "Sitios para adultos bloqueados", "back": "Volver", "cardSize": "Tamaño de tarjeta", "cores": "núcleos", "cpuNow": "AdGuard ahora · servidor {v}", "height": "Alto (px)", "incoming": "Entrada ↓", "max": "máx.", "memory": "Memoria RAM", "min": "mín.", "note": "Ancho y alto de cada tarjeta por separado. Alto entre {amin} y {amax} px, ancho entre {lmin} y {lmax} px. Predeterminado: alto {adef} px y ancho de columna.", "outgoing": "Salida ↑", "processor": "Procesador", "queries": "Consultas DNS", "reset": "Restablecer predeterminado", "resetDone": "Restablecido: alto {adef} px y ancho de columna en todas.", "resetFail": "No se pudo restablecer.", "save": "Guardar", "saveFailLogin": "No se guardó. Comprueba si iniciaste sesión.", "saveFailRetry": "No se guardó. Inténtalo de nuevo.", "saved": "¡Guardado! Vale en la página principal y en cualquier dispositivo.", "server": "servidor", "temperature": "temperatura", "threatsBlocked": "Amenazas bloqueadas", "total": "total", "usageNow": "uso ahora", "warnHeight": "Aviso: alto de «{name}» fuera del límite ({min} a {max} px).", "warnWidth": "Aviso: ancho de «{name}» fuera del límite ({min} a {max} px).", "width": "Ancho (px)"}, "fa": {"adguardUsage": "مصرف AdGuard", "adsBlocked": "تبلیغات مسدودشده", "adultBlocked": "سایت‌های بزرگسالان مسدودشده", "back": "بازگشت", "cardSize": "اندازه کارت", "cores": "هسته‌ها", "cpuNow": "AdGuard اکنون · سرور {v}", "height": "ارتفاع (پیکسل)", "incoming": "ورودی ↓", "max": "بیشینه", "memory": "حافظه RAM", "min": "کمینه", "note": "عرض و ارتفاع هر کارت جداگانه. ارتفاع بین {amin} و {amax} پیکسل، عرض بین {lmin} و {lmax} پیکسل. پیش‌فرض: ارتفاع {adef} پیکسل و عرض ستون.", "outgoing": "خروجی ↑", "processor": "پردازنده", "queries": "درخواست‌های DNS", "reset": "بازگشت به پیش‌فرض", "resetDone": "به پیش‌فرض بازگشت: ارتفاع {adef} پیکسل و عرض ستون برای همه.", "resetFail": "بازگشت به پیش‌فرض انجام نشد.", "save": "ذخیره", "saveFailLogin": "ذخیره نشد. بررسی کنید وارد شده باشید.", "saveFailRetry": "ذخیره نشد. دوباره تلاش کنید.", "saved": "ذخیره شد! در صفحه اصلی و هر دستگاهی اعمال می‌شود.", "server": "سرور", "temperature": "دما", "threatsBlocked": "تهدیدهای مسدودشده", "total": "مجموع", "usageNow": "مصرف اکنون", "warnHeight": "هشدار: ارتفاع «{name}» خارج از محدوده است ({min} تا {max} پیکسل).", "warnWidth": "هشدار: عرض «{name}» خارج از محدوده است ({min} تا {max} پیکسل).", "width": "عرض (پیکسل)"}, "fi": {"adguardUsage": "AdGuardin käyttö", "adsBlocked": "Estetyt mainokset", "adultBlocked": "Estetyt aikuissivustot", "back": "Takaisin", "cardSize": "Kortin koko", "cores": "ytimet", "cpuNow": "AdGuard nyt · palvelin {v}", "height": "Korkeus (px)", "incoming": "Saapuva ↓", "max": "maks.", "memory": "RAM-muisti", "min": "min.", "note": "Jokaisen kortin leveys ja korkeus erikseen. Korkeus {amin}–{amax} px, leveys {lmin}–{lmax} px. Oletus: korkeus {adef} px ja sarakkeen leveys.", "outgoing": "Lähtevä ↑", "processor": "Prosessori", "queries": "DNS-kyselyt", "reset": "Palauta oletus", "resetDone": "Palautettu oletukseen: korkeus {adef} px ja sarakkeen leveys kaikissa.", "resetFail": "Oletuksen palautus epäonnistui.", "save": "Tallenna", "saveFailLogin": "Ei tallennettu. Tarkista, että olet kirjautunut.", "saveFailRetry": "Ei tallennettu. Yritä uudelleen.", "saved": "Tallennettu! Voimassa etusivulla ja kaikilla laitteilla.", "server": "palvelin", "temperature": "lämpötila", "threatsBlocked": "Estetyt uhat", "total": "yhteensä", "usageNow": "käyttö nyt", "warnHeight": "Varoitus: kortin \"{name}\" korkeus on rajan ulkopuolella ({min}–{max} px).", "warnWidth": "Varoitus: kortin \"{name}\" leveys on rajan ulkopuolella ({min}–{max} px).", "width": "Leveys (px)"}, "fr": {"adguardUsage": "utilisation d'AdGuard", "adsBlocked": "Publicités bloquées", "adultBlocked": "Sites pour adultes bloqués", "back": "Retour", "cardSize": "Taille des cartes", "cores": "cœurs", "cpuNow": "AdGuard maintenant · serveur {v}", "height": "Hauteur (px)", "incoming": "Entrant ↓", "max": "max.", "memory": "Mémoire RAM", "min": "min.", "note": "Largeur et hauteur de chaque carte, séparément. Hauteur entre {amin} et {amax} px, largeur entre {lmin} et {lmax} px. Par défaut : hauteur {adef} px et largeur de colonne.", "outgoing": "Sortant ↑", "processor": "Processeur", "queries": "Requêtes DNS", "reset": "Rétablir par défaut", "resetDone": "Rétabli par défaut : hauteur {adef} px et largeur de colonne pour toutes.", "resetFail": "Échec du rétablissement par défaut.", "save": "Enregistrer", "saveFailLogin": "Non enregistré. Vérifiez que vous êtes connecté.", "saveFailRetry": "Non enregistré. Réessayez.", "saved": "Enregistré ! Valable sur la page d'accueil et sur tout appareil.", "server": "serveur", "temperature": "température", "threatsBlocked": "Menaces bloquées", "total": "total", "usageNow": "utilisation actuelle", "warnHeight": "Attention : hauteur de « {name} » hors limite ({min} à {max} px).", "warnWidth": "Attention : largeur de « {name} » hors limite ({min} à {max} px).", "width": "Largeur (px)"}, "hr": {"adguardUsage": "upotreba AdGuarda", "adsBlocked": "Blokirani oglasi", "adultBlocked": "Blokirane stranice za odrasle", "back": "Natrag", "cardSize": "Veličina kartice", "cores": "jezgre", "cpuNow": "AdGuard sada · poslužitelj {v}", "height": "Visina (px)", "incoming": "Dolazno ↓", "max": "maks.", "memory": "RAM memorija", "min": "min.", "note": "Širina i visina svake kartice zasebno. Visina od {amin} do {amax} px, širina od {lmin} do {lmax} px. Zadano: visina {adef} px i širina stupca.", "outgoing": "Odlazno ↑", "processor": "Procesor", "queries": "DNS upiti", "reset": "Vrati zadano", "resetDone": "Vraćeno zadano: visina {adef} px i širina stupca za sve.", "resetFail": "Vraćanje zadanog nije uspjelo.", "save": "Spremi", "saveFailLogin": "Nije spremljeno. Provjerite jeste li prijavljeni.", "saveFailRetry": "Nije spremljeno. Pokušajte ponovno.", "saved": "Spremljeno! Vrijedi na početnoj stranici i svakom uređaju.", "server": "poslužitelj", "temperature": "temperatura", "threatsBlocked": "Blokirane prijetnje", "total": "ukupno", "usageNow": "upotreba sada", "warnHeight": "Upozorenje: visina kartice „{name}“ izvan je granice ({min}–{max} px).", "warnWidth": "Upozorenje: širina kartice „{name}“ izvan je granice ({min}–{max} px).", "width": "Širina (px)"}, "hu": {"adguardUsage": "AdGuard-használat", "adsBlocked": "Letiltott hirdetések", "adultBlocked": "Letiltott felnőtt webhelyek", "back": "Vissza", "cardSize": "Kártyaméret", "cores": "magok", "cpuNow": "AdGuard most · szerver {v}", "height": "Magasság (px)", "incoming": "Bejövő ↓", "max": "max.", "memory": "RAM-memória", "min": "min.", "note": "Minden kártya szélessége és magassága külön. Magasság {amin}–{amax} px, szélesség {lmin}–{lmax} px. Alapértelmezett: {adef} px magasság és oszlopszélesség.", "outgoing": "Kimenő ↑", "processor": "Processzor", "queries": "DNS-lekérdezések", "reset": "Visszaállítás alapértelmezettre", "resetDone": "Visszaállítva alapértelmezettre: {adef} px magasság és oszlopszélesség mindnél.", "resetFail": "Nem sikerült visszaállítani az alapértelmezettet.", "save": "Mentés", "saveFailLogin": "Nem mentve. Ellenőrizd, be vagy-e jelentkezve.", "saveFailRetry": "Nem mentve. Próbáld újra.", "saved": "Mentve! Érvényes a főoldalon és minden eszközön.", "server": "szerver", "temperature": "hőmérséklet", "threatsBlocked": "Letiltott fenyegetések", "total": "összesen", "usageNow": "használat most", "warnHeight": "Figyelem: a(z) „{name}” magassága határon kívül van ({min}–{max} px).", "warnWidth": "Figyelem: a(z) „{name}” szélessége határon kívül van ({min}–{max} px).", "width": "Szélesség (px)"}, "id": {"adguardUsage": "Penggunaan AdGuard", "adsBlocked": "Iklan diblokir", "adultBlocked": "Konten dewasa diblokir", "back": "Kembali", "cardSize": "Ukuran kartu", "cores": "inti", "cpuNow": "AdGuard saat ini · server {v}", "height": "Tinggi", "incoming": "Masuk", "max": "maks", "memory": "Memori", "min": "min", "note": "Lebar dan tinggi dalam piksel. Kartu AdGuard: {amin}–{amax} px, kartu monitor: {lmin}–{lmax} px. Bawaan: {adef} px.", "outgoing": "Keluar", "processor": "Prosesor", "queries": "Kueri", "reset": "Atur ulang", "resetDone": "Diatur ulang ke bawaan ({adef} px).", "resetFail": "Gagal mengatur ulang.", "save": "Simpan", "saveFailLogin": "Gagal menyimpan. Masuk lagi.", "saveFailRetry": "Gagal menyimpan. Coba lagi.", "saved": "Tersimpan.", "server": "Server", "temperature": "Suhu", "threatsBlocked": "Ancaman diblokir", "total": "Total", "usageNow": "Penggunaan saat ini", "warnHeight": "{name}: tinggi harus {min}–{max} px.", "warnWidth": "{name}: lebar harus {min}–{max} px.", "width": "Lebar"}, "it": {"adguardUsage": "Utilizzo AdGuard", "adsBlocked": "Annunci bloccati", "adultBlocked": "Contenuti per adulti bloccati", "back": "Indietro", "cardSize": "Dimensioni scheda", "cores": "core", "cpuNow": "AdGuard ora · server {v}", "height": "Altezza", "incoming": "In entrata", "max": "max", "memory": "Memoria", "min": "min", "note": "Larghezza e altezza in pixel. Schede AdGuard: {amin}–{amax} px, schede monitor: {lmin}–{lmax} px. Predefinito: {adef} px.", "outgoing": "In uscita", "processor": "Processore", "queries": "Richieste", "reset": "Ripristina", "resetDone": "Ripristinato al valore predefinito ({adef} px).", "resetFail": "Ripristino non riuscito.", "save": "Salva", "saveFailLogin": "Salvataggio non riuscito. Accedi di nuovo.", "saveFailRetry": "Salvataggio non riuscito. Riprova.", "saved": "Salvato.", "server": "Server", "temperature": "Temperatura", "threatsBlocked": "Minacce bloccate", "total": "Totale", "usageNow": "Utilizzo attuale", "warnHeight": "{name}: l'altezza deve essere {min}–{max} px.", "warnWidth": "{name}: la larghezza deve essere {min}–{max} px.", "width": "Larghezza"}, "ja": {"adguardUsage": "AdGuard の使用量", "adsBlocked": "ブロックした広告", "adultBlocked": "ブロックした成人向けコンテンツ", "back": "戻る", "cardSize": "カードサイズ", "cores": "コア", "cpuNow": "現在の AdGuard · サーバー {v}", "height": "高さ", "incoming": "受信", "max": "最大", "memory": "メモリ", "min": "最小", "note": "幅と高さ（ピクセル）。AdGuard カード: {amin}–{amax} px、モニターカード: {lmin}–{lmax} px。既定値: {adef} px。", "outgoing": "送信", "processor": "プロセッサー", "queries": "クエリ", "reset": "リセット", "resetDone": "既定値（{adef} px）にリセットしました。", "resetFail": "リセットできませんでした。", "save": "保存", "saveFailLogin": "保存できませんでした。再度ログインしてください。", "saveFailRetry": "保存できませんでした。もう一度お試しください。", "saved": "保存しました。", "server": "サーバー", "temperature": "温度", "threatsBlocked": "ブロックした脅威", "total": "合計", "usageNow": "現在の使用量", "warnHeight": "{name}: 高さは {min}–{max} px にしてください。", "warnWidth": "{name}: 幅は {min}–{max} px にしてください。", "width": "幅"}, "ko": {"adguardUsage": "AdGuard 사용량", "adsBlocked": "차단된 광고", "adultBlocked": "차단된 성인 콘텐츠", "back": "뒤로", "cardSize": "카드 크기", "cores": "코어", "cpuNow": "현재 AdGuard · 서버 {v}", "height": "높이", "incoming": "수신", "max": "최대", "memory": "메모리", "min": "최소", "note": "너비와 높이(픽셀). AdGuard 카드: {amin}–{amax}px, 모니터 카드: {lmin}–{lmax}px. 기본값: {adef}px.", "outgoing": "송신", "processor": "프로세서", "queries": "쿼리", "reset": "초기화", "resetDone": "기본값({adef}px)으로 초기화됨.", "resetFail": "초기화하지 못했습니다.", "save": "저장", "saveFailLogin": "저장하지 못했습니다. 다시 로그인하세요.", "saveFailRetry": "저장하지 못했습니다. 다시 시도하세요.", "saved": "저장됨.", "server": "서버", "temperature": "온도", "threatsBlocked": "차단된 위협", "total": "합계", "usageNow": "현재 사용량", "warnHeight": "{name}: 높이는 {min}–{max}px여야 합니다.", "warnWidth": "{name}: 너비는 {min}–{max}px여야 합니다.", "width": "너비"}, "nl": {"adguardUsage": "AdGuard-gebruik", "adsBlocked": "Geblokkeerde advertenties", "adultBlocked": "Geblokkeerde inhoud voor volwassenen", "back": "Terug", "cardSize": "Kaartgrootte", "cores": "kernen", "cpuNow": "AdGuard nu · server {v}", "height": "Hoogte", "incoming": "Inkomend", "max": "max", "memory": "Geheugen", "min": "min", "note": "Breedte en hoogte in pixels. AdGuard-kaarten: {amin}–{amax} px, monitorkaarten: {lmin}–{lmax} px. Standaard: {adef} px.", "outgoing": "Uitgaand", "processor": "Processor", "queries": "Query's", "reset": "Resetten", "resetDone": "Gereset naar standaard ({adef} px).", "resetFail": "Resetten mislukt.", "save": "Opslaan", "saveFailLogin": "Opslaan mislukt. Log opnieuw in.", "saveFailRetry": "Opslaan mislukt. Probeer opnieuw.", "saved": "Opgeslagen.", "server": "Server", "temperature": "Temperatuur", "threatsBlocked": "Geblokkeerde bedreigingen", "total": "Totaal", "usageNow": "Huidig gebruik", "warnHeight": "{name}: hoogte moet {min}–{max} px zijn.", "warnWidth": "{name}: breedte moet {min}–{max} px zijn.", "width": "Breedte"}, "no": {"adguardUsage": "AdGuard-bruk", "adsBlocked": "Blokkerte annonser", "adultBlocked": "Blokkert voksent innhold", "back": "Tilbake", "cardSize": "Kortstørrelse", "cores": "kjerner", "cpuNow": "AdGuard nå · server {v}", "height": "Høyde", "incoming": "Innkommende", "max": "maks", "memory": "Minne", "min": "min", "note": "Bredde og høyde i piksler. AdGuard-kort: {amin}–{amax} px, monitorkort: {lmin}–{lmax} px. Standard: {adef} px.", "outgoing": "Utgående", "processor": "Prosessor", "queries": "Forespørsler", "reset": "Tilbakestill", "resetDone": "Tilbakestilt til standard ({adef} px).", "resetFail": "Kunne ikke tilbakestille.", "save": "Lagre", "saveFailLogin": "Kunne ikke lagre. Logg inn på nytt.", "saveFailRetry": "Kunne ikke lagre. Prøv igjen.", "saved": "Lagret.", "server": "Server", "temperature": "Temperatur", "threatsBlocked": "Blokkerte trusler", "total": "Totalt", "usageNow": "Bruk nå", "warnHeight": "{name}: høyden må være {min}–{max} px.", "warnWidth": "{name}: bredden må være {min}–{max} px.", "width": "Bredde"}, "pl": {"adguardUsage": "Użycie AdGuard", "adsBlocked": "Zablokowane reklamy", "adultBlocked": "Zablokowane treści dla dorosłych", "back": "Wstecz", "cardSize": "Rozmiar karty", "cores": "rdzenie", "cpuNow": "AdGuard teraz · serwer {v}", "height": "Wysokość", "incoming": "Przychodzące", "max": "maks", "memory": "Pamięć", "min": "min", "note": "Szerokość i wysokość w pikselach. Karty AdGuard: {amin}–{amax} px, karty monitora: {lmin}–{lmax} px. Domyślnie: {adef} px.", "outgoing": "Wychodzące", "processor": "Procesor", "queries": "Zapytania", "reset": "Resetuj", "resetDone": "Zresetowano do domyślnego ({adef} px).", "resetFail": "Nie udało się zresetować.", "save": "Zapisz", "saveFailLogin": "Nie udało się zapisać. Zaloguj się ponownie.", "saveFailRetry": "Nie udało się zapisać. Spróbuj ponownie.", "saved": "Zapisano.", "server": "Serwer", "temperature": "Temperatura", "threatsBlocked": "Zablokowane zagrożenia", "total": "Razem", "usageNow": "Bieżące użycie", "warnHeight": "{name}: wysokość musi wynosić {min}–{max} px.", "warnWidth": "{name}: szerokość musi wynosić {min}–{max} px.", "width": "Szerokość"}, "pt-br": {"adguardUsage": "consumo do AdGuard", "adsBlocked": "Anúncios bloqueados", "adultBlocked": "Bloqueado sites adultos", "back": "Voltar", "cardSize": "Alteração de card", "cores": "núcleos", "cpuNow": "AdGuard agora · servidor {v}", "height": "Altura (px)", "incoming": "entrada", "max": "máx", "memory": "Memória RAM", "min": "mín", "note": "Largura e altura de cada card, separadamente. Altura entre {amin} e {amax} px, largura entre {lmin} e {lmax} px. Padrão: altura {adef} px e largura da coluna.", "outgoing": "saída", "processor": "Processador", "queries": "Consultas de DNS", "reset": "Voltar ao padrão", "resetDone": "Voltou ao padrão: altura {adef} px e largura da coluna em todos.", "resetFail": "Não voltou ao padrão.", "save": "Salvar", "saveFailLogin": "Não salvou. Confere se está logado.", "saveFailRetry": "Não salvou. Tenta de novo.", "saved": "Salvo! Vale na página inicial e em qualquer aparelho.", "server": "servidor", "temperature": "temperatura", "threatsBlocked": "Ameaças bloqueadas", "total": "total", "usageNow": "uso agora", "warnHeight": "Aviso: altura de \"{name}\" fora do limite ({min} a {max} px).", "warnWidth": "Aviso: largura de \"{name}\" fora do limite ({min} a {max} px).", "width": "Largura (px)"}, "pt-pt": {"adguardUsage": "Utilização do AdGuard", "adsBlocked": "Anúncios bloqueados", "adultBlocked": "Conteúdo adulto bloqueado", "back": "Voltar", "cardSize": "Tamanho do cartão", "cores": "núcleos", "cpuNow": "AdGuard agora · servidor {v}", "height": "Altura", "incoming": "Entrada", "max": "máx", "memory": "Memória", "min": "mín", "note": "Largura e altura em píxeis. Cartões AdGuard: {amin}–{amax} px, cartões do monitor: {lmin}–{lmax} px. Predefinição: {adef} px.", "outgoing": "Saída", "processor": "Processador", "queries": "Consultas", "reset": "Repor", "resetDone": "Reposto para a predefinição ({adef} px).", "resetFail": "Não foi possível repor.", "save": "Guardar", "saveFailLogin": "Não foi possível guardar. Inicie sessão novamente.", "saveFailRetry": "Não foi possível guardar. Tente novamente.", "saved": "Guardado.", "server": "Servidor", "temperature": "Temperatura", "threatsBlocked": "Ameaças bloqueadas", "total": "Total", "usageNow": "Utilização atual", "warnHeight": "{name}: a altura deve ser {min}–{max} px.", "warnWidth": "{name}: a largura deve ser {min}–{max} px.", "width": "Largura"}, "ro": {"adguardUsage": "Utilizare AdGuard", "adsBlocked": "Reclame blocate", "adultBlocked": "Conținut pentru adulți blocat", "back": "Înapoi", "cardSize": "Dimensiunea cardului", "cores": "nuclee", "cpuNow": "AdGuard acum · server {v}", "height": "Înălțime", "incoming": "Intrare", "max": "max", "memory": "Memorie", "min": "min", "note": "Lățime și înălțime în pixeli. Carduri AdGuard: {amin}–{amax} px, carduri monitor: {lmin}–{lmax} px. Implicit: {adef} px.", "outgoing": "Ieșire", "processor": "Procesor", "queries": "Interogări", "reset": "Resetează", "resetDone": "Resetat la implicit ({adef} px).", "resetFail": "Resetarea a eșuat.", "save": "Salvează", "saveFailLogin": "Salvarea a eșuat. Autentifică-te din nou.", "saveFailRetry": "Salvarea a eșuat. Încearcă din nou.", "saved": "Salvat.", "server": "Server", "temperature": "Temperatură", "threatsBlocked": "Amenințări blocate", "total": "Total", "usageNow": "Utilizare curentă", "warnHeight": "{name}: înălțimea trebuie să fie {min}–{max} px.", "warnWidth": "{name}: lățimea trebuie să fie {min}–{max} px.", "width": "Lățime"}, "ru": {"adguardUsage": "Использование AdGuard", "adsBlocked": "Заблокировано рекламы", "adultBlocked": "Заблокировано контента для взрослых", "back": "Назад", "cardSize": "Размер карточки", "cores": "ядер", "cpuNow": "AdGuard сейчас · сервер {v}", "height": "Высота", "incoming": "Входящий", "max": "макс", "memory": "Память", "min": "мин", "note": "Ширина и высота в пикселях. Карточки AdGuard: {amin}–{amax} px, карточки монитора: {lmin}–{lmax} px. По умолчанию: {adef} px.", "outgoing": "Исходящий", "processor": "Процессор", "queries": "Запросы", "reset": "Сбросить", "resetDone": "Сброшено к значению по умолчанию ({adef} px).", "resetFail": "Не удалось сбросить.", "save": "Сохранить", "saveFailLogin": "Не удалось сохранить. Войдите снова.", "saveFailRetry": "Не удалось сохранить. Попробуйте ещё раз.", "saved": "Сохранено.", "server": "Сервер", "temperature": "Температура", "threatsBlocked": "Заблокировано угроз", "total": "Всего", "usageNow": "Текущее использование", "warnHeight": "{name}: высота должна быть {min}–{max} px.", "warnWidth": "{name}: ширина должна быть {min}–{max} px.", "width": "Ширина"}, "si-lk": {"adguardUsage": "AdGuard භාවිතය", "adsBlocked": "අවහිර කළ දැන්වීම්", "adultBlocked": "අවහිර කළ වැඩිහිටි අන්තර්ගතය", "back": "ආපසු", "cardSize": "කාඩ්පත් ප්‍රමාණය", "cores": "හර", "cpuNow": "දැන් AdGuard · සේවාදායකය {v}", "height": "උස", "incoming": "ඇතුළු වන", "max": "උපරිම", "memory": "මතකය", "min": "අවම", "note": "පළල සහ උස පික්සලවලින්. AdGuard කාඩ්පත්: {amin}–{amax} px, නිරීක්ෂණ කාඩ්පත්: {lmin}–{lmax} px. පෙරනිමිය: {adef} px.", "outgoing": "පිටතට යන", "processor": "සකසනය", "queries": "විමසුම්", "reset": "යළි සකසන්න", "resetDone": "පෙරනිමියට යළි සකසන ලදී ({adef} px).", "resetFail": "යළි සැකසීමට නොහැකි විය.", "save": "සුරකින්න", "saveFailLogin": "සුරැකීමට නොහැකි විය. නැවත පිවිසෙන්න.", "saveFailRetry": "සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.", "saved": "සුරකින ලදී.", "server": "සේවාදායකය", "temperature": "උෂ්ණත්වය", "threatsBlocked": "අවහිර කළ තර්ජන", "total": "එකතුව", "usageNow": "වත්මන් භාවිතය", "warnHeight": "{name}: උස {min}–{max} px විය යුතුය.", "warnWidth": "{name}: පළල {min}–{max} px විය යුතුය.", "width": "පළල"}, "sk": {"adguardUsage": "Využitie AdGuard", "adsBlocked": "Blokované reklamy", "adultBlocked": "Blokovaný obsah pre dospelých", "back": "Späť", "cardSize": "Veľkosť karty", "cores": "jadier", "cpuNow": "AdGuard teraz · server {v}", "height": "Výška", "incoming": "Prichádzajúce", "max": "max", "memory": "Pamäť", "min": "min", "note": "Šírka a výška v pixeloch. Karty AdGuard: {amin}–{amax} px, karty monitora: {lmin}–{lmax} px. Predvolené: {adef} px.", "outgoing": "Odchádzajúce", "processor": "Procesor", "queries": "Dotazy", "reset": "Resetovať", "resetDone": "Resetované na predvolené ({adef} px).", "resetFail": "Resetovanie zlyhalo.", "save": "Uložiť", "saveFailLogin": "Uloženie zlyhalo. Prihláste sa znova.", "saveFailRetry": "Uloženie zlyhalo. Skúste to znova.", "saved": "Uložené.", "server": "Server", "temperature": "Teplota", "threatsBlocked": "Blokované hrozby", "total": "Spolu", "usageNow": "Aktuálne využitie", "warnHeight": "{name}: výška musí byť {min}–{max} px.", "warnWidth": "{name}: šírka musí byť {min}–{max} px.", "width": "Šírka"}, "sl": {"adguardUsage": "Uporaba AdGuarda", "adsBlocked": "Blokirani oglasi", "adultBlocked": "Blokirana vsebina za odrasle", "back": "Nazaj", "cardSize": "Velikost kartice", "cores": "Jedra", "cpuNow": "AdGuard zdaj · strežnik {v}", "height": "Višina", "incoming": "Dohodni", "max": "maks", "memory": "Pomnilnik", "min": "min", "note": "Širina in višina: {amin}–{amax} / {lmin}–{lmax}. Privzeto: {adef}.", "outgoing": "Odhodni", "processor": "Procesor", "queries": "Poizvedbe", "reset": "Ponastavi", "resetDone": "Ponastavljeno na privzeto ({adef}).", "resetFail": "Ponastavitev ni uspela. Poskusite znova.", "save": "Shrani", "saveFailLogin": "Shranjevanje ni uspelo. Prijavite se znova.", "saveFailRetry": "Shranjevanje ni uspelo. Poskusite znova.", "saved": "Shranjeno", "server": "Strežnik", "temperature": "Temperatura", "threatsBlocked": "Blokirane grožnje", "total": "Skupaj", "usageNow": "Uporaba zdaj", "warnHeight": "{name}: višina mora biti med {min} in {max}.", "warnWidth": "{name}: širina mora biti med {min} in {max}.", "width": "Širina"}, "sr-cs": {"adguardUsage": "Upotreba AdGuarda", "adsBlocked": "Blokirane reklame", "adultBlocked": "Blokiran sadržaj za odrasle", "back": "Nazad", "cardSize": "Veličina kartice", "cores": "Jezgra", "cpuNow": "AdGuard sada · server {v}", "height": "Visina", "incoming": "Dolazni", "max": "maks", "memory": "Memorija", "min": "min", "note": "Širina i visina: {amin}–{amax} / {lmin}–{lmax}. Podrazumevano: {adef}.", "outgoing": "Odlazni", "processor": "Procesor", "queries": "Upiti", "reset": "Resetuj", "resetDone": "Resetovano na podrazumevano ({adef}).", "resetFail": "Resetovanje nije uspelo. Pokušajte ponovo.", "save": "Sačuvaj", "saveFailLogin": "Čuvanje nije uspelo. Prijavite se ponovo.", "saveFailRetry": "Čuvanje nije uspelo. Pokušajte ponovo.", "saved": "Sačuvano", "server": "Server", "temperature": "Temperatura", "threatsBlocked": "Blokirane pretnje", "total": "Ukupno", "usageNow": "Upotreba sada", "warnHeight": "{name}: visina mora biti između {min} i {max}.", "warnWidth": "{name}: širina mora biti između {min} i {max}.", "width": "Širina"}, "sv": {"adguardUsage": "AdGuard-användning", "adsBlocked": "Blockerade annonser", "adultBlocked": "Blockerat vuxeninnehåll", "back": "Tillbaka", "cardSize": "Kortstorlek", "cores": "Kärnor", "cpuNow": "AdGuard nu · server {v}", "height": "Höjd", "incoming": "Inkommande", "max": "max", "memory": "Minne", "min": "min", "note": "Bredd och höjd: {amin}–{amax} / {lmin}–{lmax}. Standard: {adef}.", "outgoing": "Utgående", "processor": "Processor", "queries": "Frågor", "reset": "Återställ", "resetDone": "Återställt till standard ({adef}).", "resetFail": "Det gick inte att återställa. Försök igen.", "save": "Spara", "saveFailLogin": "Det gick inte att spara. Logga in igen.", "saveFailRetry": "Det gick inte att spara. Försök igen.", "saved": "Sparat", "server": "Server", "temperature": "Temperatur", "threatsBlocked": "Blockerade hot", "total": "Totalt", "usageNow": "Användning nu", "warnHeight": "{name}: höjden måste vara mellan {min} och {max}.", "warnWidth": "{name}: bredden måste vara mellan {min} och {max}.", "width": "Bredd"}, "th": {"adguardUsage": "การใช้งาน AdGuard", "adsBlocked": "โฆษณาที่บล็อก", "adultBlocked": "เนื้อหาผู้ใหญ่ที่บล็อก", "back": "กลับ", "cardSize": "ขนาดการ์ด", "cores": "คอร์", "cpuNow": "AdGuard ตอนนี้ · เซิร์ฟเวอร์ {v}", "height": "ความสูง", "incoming": "ขาเข้า", "max": "สูงสุด", "memory": "หน่วยความจำ", "min": "ต่ำสุด", "note": "ความกว้างและความสูง: {amin}–{amax} / {lmin}–{lmax} ค่าเริ่มต้น: {adef}", "outgoing": "ขาออก", "processor": "โปรเซสเซอร์", "queries": "คำค้น", "reset": "รีเซ็ต", "resetDone": "รีเซ็ตเป็นค่าเริ่มต้นแล้ว ({adef})", "resetFail": "รีเซ็ตไม่สำเร็จ โปรดลองอีกครั้ง", "save": "บันทึก", "saveFailLogin": "บันทึกไม่สำเร็จ โปรดเข้าสู่ระบบอีกครั้ง", "saveFailRetry": "บันทึกไม่สำเร็จ โปรดลองอีกครั้ง", "saved": "บันทึกแล้ว", "server": "เซิร์ฟเวอร์", "temperature": "อุณหภูมิ", "threatsBlocked": "ภัยคุกคามที่บล็อก", "total": "รวม", "usageNow": "การใช้งานตอนนี้", "warnHeight": "{name}: ความสูงต้องอยู่ระหว่าง {min} ถึง {max}", "warnWidth": "{name}: ความกว้างต้องอยู่ระหว่าง {min} ถึง {max}", "width": "ความกว้าง"}, "tr": {"adguardUsage": "AdGuard kullanımı", "adsBlocked": "Engellenen reklamlar", "adultBlocked": "Engellenen yetişkin içeriği", "back": "Geri", "cardSize": "Kart boyutu", "cores": "Çekirdekler", "cpuNow": "AdGuard şimdi · sunucu {v}", "height": "Yükseklik", "incoming": "Gelen", "max": "maks", "memory": "Bellek", "min": "min", "note": "Genişlik ve yükseklik: {amin}–{amax} / {lmin}–{lmax}. Varsayılan: {adef}.", "outgoing": "Giden", "processor": "İşlemci", "queries": "Sorgular", "reset": "Sıfırla", "resetDone": "Varsayılana sıfırlandı ({adef}).", "resetFail": "Sıfırlanamadı. Tekrar deneyin.", "save": "Kaydet", "saveFailLogin": "Kaydedilemedi. Tekrar giriş yapın.", "saveFailRetry": "Kaydedilemedi. Tekrar deneyin.", "saved": "Kaydedildi", "server": "Sunucu", "temperature": "Sıcaklık", "threatsBlocked": "Engellenen tehditler", "total": "Toplam", "usageNow": "Şu anki kullanım", "warnHeight": "{name}: yükseklik {min} ile {max} arasında olmalıdır.", "warnWidth": "{name}: genişlik {min} ile {max} arasında olmalıdır.", "width": "Genişlik"}, "uk": {"adguardUsage": "Використання AdGuard", "adsBlocked": "Заблоковано реклами", "adultBlocked": "Заблоковано вміст для дорослих", "back": "Назад", "cardSize": "Розмір картки", "cores": "Ядра", "cpuNow": "AdGuard зараз · сервер {v}", "height": "Висота", "incoming": "Вхідний", "max": "макс", "memory": "Пам’ять", "min": "мін", "note": "Ширина й висота: {amin}–{amax} / {lmin}–{lmax}. Типово: {adef}.", "outgoing": "Вихідний", "processor": "Процесор", "queries": "Запити", "reset": "Скинути", "resetDone": "Скинуто до типового ({adef}).", "resetFail": "Не вдалося скинути. Спробуйте ще раз.", "save": "Зберегти", "saveFailLogin": "Не вдалося зберегти. Увійдіть знову.", "saveFailRetry": "Не вдалося зберегти. Спробуйте ще раз.", "saved": "Збережено", "server": "Сервер", "temperature": "Температура", "threatsBlocked": "Заблоковано загроз", "total": "Разом", "usageNow": "Використання зараз", "warnHeight": "{name}: висота має бути від {min} до {max}.", "warnWidth": "{name}: ширина має бути від {min} до {max}.", "width": "Ширина"}, "vi": {"adguardUsage": "Mức dùng AdGuard", "adsBlocked": "Quảng cáo đã chặn", "adultBlocked": "Nội dung người lớn đã chặn", "back": "Quay lại", "cardSize": "Kích thước thẻ", "cores": "Nhân", "cpuNow": "AdGuard hiện tại · máy chủ {v}", "height": "Chiều cao", "incoming": "Vào", "max": "tối đa", "memory": "Bộ nhớ", "min": "tối thiểu", "note": "Chiều rộng và chiều cao: {amin}–{amax} / {lmin}–{lmax}. Mặc định: {adef}.", "outgoing": "Ra", "processor": "Bộ xử lý", "queries": "Truy vấn", "reset": "Đặt lại", "resetDone": "Đã đặt lại về mặc định ({adef}).", "resetFail": "Đặt lại thất bại. Hãy thử lại.", "save": "Lưu", "saveFailLogin": "Lưu thất bại. Hãy đăng nhập lại.", "saveFailRetry": "Lưu thất bại. Hãy thử lại.", "saved": "Đã lưu", "server": "Máy chủ", "temperature": "Nhiệt độ", "threatsBlocked": "Mối đe dọa đã chặn", "total": "Tổng", "usageNow": "Mức dùng hiện tại", "warnHeight": "{name}: chiều cao phải từ {min} đến {max}.", "warnWidth": "{name}: chiều rộng phải từ {min} đến {max}.", "width": "Chiều rộng"}, "zh-cn": {"adguardUsage": "AdGuard 用量", "adsBlocked": "已拦截广告", "adultBlocked": "已拦截成人内容", "back": "返回", "cardSize": "卡片大小", "cores": "核心", "cpuNow": "AdGuard 当前 · 服务器 {v}", "height": "高度", "incoming": "传入", "max": "最大", "memory": "内存", "min": "最小", "note": "宽度和高度：{amin}–{amax} / {lmin}–{lmax}。默认：{adef}。", "outgoing": "传出", "processor": "处理器", "queries": "查询", "reset": "重置", "resetDone": "已重置为默认值（{adef}）。", "resetFail": "重置失败，请重试。", "save": "保存", "saveFailLogin": "保存失败，请重新登录。", "saveFailRetry": "保存失败，请重试。", "saved": "已保存", "server": "服务器", "temperature": "温度", "threatsBlocked": "已拦截威胁", "total": "总计", "usageNow": "当前用量", "warnHeight": "{name}：高度须在 {min} 到 {max} 之间。", "warnWidth": "{name}：宽度须在 {min} 到 {max} 之间。", "width": "宽度"}, "zh-tw": {"adguardUsage": "AdGuard 用量", "adsBlocked": "已封鎖廣告", "adultBlocked": "已封鎖成人內容", "back": "返回", "cardSize": "卡片大小", "cores": "核心", "cpuNow": "AdGuard 目前 · 伺服器 {v}", "height": "高度", "incoming": "傳入", "max": "最大", "memory": "記憶體", "min": "最小", "note": "寬度和高度：{amin}–{amax} / {lmin}–{lmax}。預設：{adef}。", "outgoing": "傳出", "processor": "處理器", "queries": "查詢", "reset": "重設", "resetDone": "已重設為預設值（{adef}）。", "resetFail": "重設失敗，請重試。", "save": "儲存", "saveFailLogin": "儲存失敗，請重新登入。", "saveFailRetry": "儲存失敗，請重試。", "saved": "已儲存", "server": "伺服器", "temperature": "溫度", "threatsBlocked": "已封鎖威脅", "total": "總計", "usageNow": "目前用量", "warnHeight": "{name}：高度須在 {min} 到 {max} 之間。", "warnWidth": "{name}：寬度須在 {min} 到 {max} 之間。", "width": "寬度"}};
+  var NATIVOS = {"consultas": ["DNS 查询", "DNS 查詢", "DNS-forespørgsler", "Kueri DNS", "DNS-forespørsler", "DNS-frågor", "DNS zahtevi", "DNS upiti", "Poizvedbe DNS", "DNS-verzoeken", "DNS-kyselyt", "Dotazy DNS", "DNS-Anfragen", "DNS dopyty", "Richieste DNS", "Zapytania DNS", "Consultas de DNS", "DNS sorguları", "Interogări DNS", "Consultas DNS", "DNS 쿼리", "DNS kérések", "Requêtes DNS", "Truy vấn DNS", "DNSクエリ", "طلبات ال دي إن اس", "جستارهای DNS", "DNS-запросы", "DNS-запыты", "DNS запити", "DNS заявки", "การค้นหา DNS", "ව.නා.ප. විමසුම්", "DNS queries"], "anuncios": ["已拦截的广告", "已封鎖的廣告", "Blokerede annoncer", "Iklan terblokir", "Blokkerte annonser", "Blockerade annonser", "Blokiranih reklama", "Blokirani oglasi", "Onemogočeno oglasov", "Geblokkeerde advertenties", "Estettyä mainosta", "Zablokované reklamy", "Werbung blockiert", "Annunci bloccati", "Zablokowane reklamy", "Anúncios bloqueados", "Reklam engellendi", "Reclame blocate", "Anuncios bloqueados", "차단된 광고", "Tiltott hirdetések", "Annonces bloquées", "Quảng cáo đã chặn", "ブロック済み広告数", "الإعلانات المحظورة", "تبلیغات مسدود شده", "Заблокировано баннеров", "Заблакіравана рэкламы", "Заблоковано банерів", "Блокирани банери", "ปิดกั้นโฆษณา", "අවහිර කළ දැන්වීම්", "Blocked ads"], "ameacas": ["危险已拦截", "已封鎖的威脅", "Blokerede trusler", "Ancaman diblokir", "Trusler blokkert", "Hot blockerade", "Blokirano pretnji", "Prijetnji blokirano", "Onemogočeno groženj", "Geblokk. bedreigingen", "Uhkia estetty", "Zablokovaných hrozeb", "Bedrohungen blockiert", "Zablok. hrozieb", "Minacce bloccate", "Zablokowanych zagrożeń", "Ameaças bloqueadas", "Engellenen tehdit", "Amenințări blocate", "Amenazas bloqueadas", "차단된 위협", "Blokkolt fenyegetések", "Menaces bloquées", "Các mối đe doạ bị chặn", "脅威ブロック数", "التهديدات المحظورة", "تهدید مسدود شد", "Заблокировано угроз", "Заблакіраваныя пагрозы", "Заблоковано загроз", "Блокирани заплахи", "ปิดกั้นภัยคุกคามแล้ว", "අවහිර කළ තර්ජන", "Threats blocked"], "adultos": ["成人网站已拦截", "成人網站已封鎖", "Blokerede voksenwebsteder", "Situs web dewasa terblokir", "Voksen nettsteder blokkert", "Blockerade webbplatser för vuxna", "Blokirani veb-sajtovi za odrasle", "Blokirane web stranice za odrasle", "Onemogočene spletne strani za odrasle", "Websites voor volwassenen geblokkeerd", "Estetyt aikuisviihdesivustot", "Blokované webové stránky pro dospělé", "Erwachsenenseiten blockiert", "Blokované webové stránky pre dospelých", "Siti web per adulti bloccati", "Zablokowane strony internetowe dla dorosłych", "Sites adultos bloqueados", "Engellenen yetişkin içerikli site", "Site-uri web pentru adulți blocate", "Sítios adultos bloqueados", "Sitios web para adultos bloqueados", "성인 웹사이트 차단됨", "Felnőtt weboldalak letiltva", "Sites web pour adultes bloqués", "Trang web người lớn bị chặn", "ブロック済み成人向けサイト", "تم حظر مواقع البالغين", "تارنماهای بزرگسال مسدود شده", "Заблокировано сайтов для взрослых", "Заблакіраваныя вэб-сайты для дарослых", "Заблоковано сайтів для дорослих", "Блокирани сайтове за възрастни", "เว็บไซต์สำหรับผู้ใหญ่ที่ถูกปิดกั้น", "අවහිර කළ වැඩිහිටි වියමන අඩවි", "Adult websites blocked"]};
+  var GUIAS_NATIVO = ["设置指南", "設定指南", "Opsætningsvejledning", "Panduan penyiapan", "Oppsettveiledning", "Konfigurationsguide", "Uputstvo za postavljanje", "Vodič za postavljanje", "Navodila za nastavitev", "Installatiehandleiding", "Asennusopas", "Průvodce nastavením", "Leitfaden zur Einrichtung", "Sprievodca nastavením", "Guida di installazione", "Przewodnik konfiguracji", "Guia de configuração", "Kurulum rehberi", "Ghid de instalare", "Guia de instalação", "Guía de configuración", "설정 가이드", "Beállítási útmutató", "Guide de configuration", "Hướng dẫn thiết lập", "セットアップガイド", "دليل الإعداد", "راهنمای برپایی", "Инструкция", "Інструкцыя па наладцы", "Інструкція", "Ръководство за настройка", "วิธีการตั้งค่า", "පිහිටුවීමේ මාර්ගෝපදේශය", "Setup guide"];
+  var SAIR_NATIVO = ["退出", "登出", "Log ud", "Keluar", "Logg av", "Logga ut", "Odjavi se", "Odjava", "Afmelden", "Kirjaudu ulos", "Odhlásit se", "Abmelden", "Odhlásenie", "Disconnetti", "Wyloguj się", "Sair", "Çıkış yap", "Deconectați-vă", "Encerrar sessão", "Cerrar sesión", "로그아웃", "Kijelentkezés", "Déconnexion", "Đăng xuất", "ログアウト", "تسجيل خروج", "خروج", "Выйти", "Выйсці", "Вийти", "Изход", "ออกจากระบบ", "වරන්න", "Log out"];
+  var MENU_NATIVO = ["仪表盘", "儀表板", "Kontrolpanel", "Beranda", "Kontrollsenter", "Kontrollpanel", "Kontrolna tabla", "Upravljačka ploča", "Nadzorna plošča", "Dashboard", "Tila", "Hlavní panel", "Riadiaci panel", "Cruscotto", "Panel kontrolny", "Painel", "Pano", "Tablou de bord", "Panel de control", "대시보드", "Irányítópult", "Tableau de bord", "Tổng quan", "ダッシュボード", "لوحة القيادة", "داشبورد", "Панель управления", "Панэль кіравання", "Панель керування", "Табло", "แผงควบคุม", "උපකරණ පුවරුව", "设置", "設定", "Indstillinger", "Pengaturan", "Innstillinger", "Inställningar", "Postavke", "Nastavitve", "Instellingen", "Asetukset", "Nastavení", "Einstellungen", "Nastavenia", "Impostazioni", "Ustawienia", "Configurações", "Ayarlar", "Setări", "Definições", "Configuración", "설정", "Beállítások", "Paramètres", "Cài đặt", "الإعدادات", "تنظیمات", "Настройки", "Налады", "Налаштування", "การตั้งค่า", "සැකසුම්", "Settings", "过滤器", "過濾器", "Filtre", "Filter", "Filteri", "Filtri", "Filters", "Suodattimet", "Filtry", "Filtros", "Filtreler", "Suscripciones a filtros", "필터", "Szűrők", "Filtres", "Bộ lọc", "フィルタ", "التصفية", "فيلترها", "Фильтры", "Фільтры", "Фільтри", "Филтри", "ตัวกรอง", "පෙරහන්", "查询日志", "查詢紀錄", "Forespørgselslog", "Log query", "Spørringslogg", "Frågelogg", "Dnevnik upita", "Dnevnik poizvedb", "Zoekopdrachtlogboek", "Kyselyloki", "Protokol dotazů", "Anfragenprotokoll", "Denník dopytov", "Registro richieste", "Dziennik zapytań", "Registro de consultas", "Sorgu günlüğü", "Jurnal interogări", "Registo de consultas", "쿼리 로그", "Lekérési napló", "Journal des requêtes", "Nhật ký truy vấn", "クエリログ", "سجل الاستعلامات", "گزارش جستار", "Журнал запросов", "Журнал запытаў", "Журнал запитів", "Дневник на заявки", "บันทึกการสืบค้น", "විමසුම් සටහන", "Query log", "设置指南", "設定指南", "Opsætningsvejledning", "Panduan penyiapan", "Oppsettveiledning", "Konfigurationsguide", "Uputstvo za postavljanje", "Vodič za postavljanje", "Navodila za nastavitev", "Installatiehandleiding", "Asennusopas", "Průvodce nastavením", "Leitfaden zur Einrichtung", "Sprievodca nastavením", "Guida di installazione", "Przewodnik konfiguracji", "Guia de configuração", "Kurulum rehberi", "Ghid de instalare", "Guia de instalação", "Guía de configuración", "설정 가이드", "Beállítási útmutató", "Guide de configuration", "Hướng dẫn thiết lập", "セットアップガイド", "دليل الإعداد", "راهنمای برپایی", "Инструкция", "Інструкцыя па наладцы", "Інструкція", "Ръководство за настройка", "วิธีการตั้งค่า", "පිහිටුවීමේ මාර්ගෝපදේශය", "Setup guide", "退出", "登出", "Log ud", "Keluar", "Logg av", "Logga ut", "Odjavi se", "Odjava", "Afmelden", "Kirjaudu ulos", "Odhlásit se", "Abmelden", "Odhlásenie", "Disconnetti", "Wyloguj się", "Sair", "Çıkış yap", "Deconectați-vă", "Encerrar sessão", "Cerrar sesión", "로그아웃", "Kijelentkezés", "Déconnexion", "Đăng xuất", "ログアウト", "تسجيل خروج", "خروج", "Выйти", "Выйсці", "Вийти", "Изход", "ออกจากระบบ", "වරන්න", "Log out"];
+  function normalizarIdioma(v){
+    v = String(v || '').trim().toLowerCase().replace(/_/g, '-');
+    if(!v || v === 'auto') return '';
+    var alias = {'pt':'pt-pt','zh':'zh-cn','zh-hk':'zh-tw',
+      'zh-mo':'zh-tw','nb':'no','nn':'no','sr':'sr-cs',
+      'si':'si-lk','in':'id'};
+    if(I18N[v]) return v;
+    if(alias[v]) return alias[v];
+    var base = v.split('-')[0];
+    if(I18N[base]) return base;
+    return alias[base] || '';
+  }
+  function detectarIdioma(){
+    try {
+      var q = new URLSearchParams(window.location.search || '');
+      var daUrl = normalizarIdioma(q.get('lang'));
+      if(daUrl) return daUrl;
+    } catch(e) {}
+    try {
+      var salvo = window.localStorage.getItem('language');
+      if(salvo){
+        try { salvo = JSON.parse(salvo); } catch(e) {}
+        var doSalvo = normalizarIdioma(salvo);
+        if(doSalvo) return doSalvo;
+      }
+    } catch(e) {}
+    try {
+      var doHtml = normalizarIdioma(
+        document.documentElement && document.documentElement.lang);
+      if(doHtml) return doHtml;
+    } catch(e) {}
+    try {
+      var navs = (window.navigator && window.navigator.languages) ||
+        [window.navigator && window.navigator.language];
+      for(var i = 0; i < navs.length; i++){
+        var doNav = normalizarIdioma(navs[i]);
+        if(doNav) return doNav;
+      }
+    } catch(e) {}
+    return 'en';
+  }
+  var IDIOMA = detectarIdioma();
+  var T = I18N[IDIOMA] || I18N.en;
+  function tr(chave, vars){
+    var s = T[chave] || I18N.en[chave] || chave;
+    if(vars) Object.keys(vars).forEach(function(k){
+      s = s.split('{' + k + '}').join(String(vars[k]));
+    });
+    return s;
+  }
+  function idTituloNativo(titulo){
+    var t = String(titulo || '').trim();
+    for(var id in NATIVOS){
+      if(NATIVOS[id].indexOf(t) >= 0) return id;
+    }
+    if(/consultas|dns\s*queries/i.test(t)) return 'consultas';
+    if(/ameaça|malware|threat/i.test(t)) return 'ameacas';
+    if(/adulto|adult|parental/i.test(t)) return 'adultos';
+    if(/anúncio|anuncio|blocked|bloquead/i.test(t)) return 'anuncios';
+    return null;
+  }
   function temClasse(el, token){
     return classeDe(el).split(/\s+/).indexOf(token) >= 0;
   }
@@ -197,9 +267,7 @@ SCRIPT = r"""
     if(el.children && el.children.length > 2) return false;
     var t = (el.textContent || '').trim();
     if(!t || t.length > 60) return false;
-    for(var i = 0; i < TITULOS.length; i++){
-      if(TITULOS[i].test(t)) return true;
-    }
+    if(idTituloNativo(t)) return true;
     return false;
   }
 
@@ -586,13 +654,11 @@ SCRIPT = r"""
      próprio painel (sessão do navegador). Só o estilo do gráfico
      muda para o preenchido dos de baixo; dado nenhum muda. */
   function serieDoCard(titulo){
-    if(/consultas|dns\s*queries/i.test(titulo)) return 'dns_queries';
-    if(/anúncio|anuncio|blocked by|bloqueados/i.test(titulo) &&
-       !/ameaça|malware|adulto/i.test(titulo)) return 'blocked_filtering';
-    if(/ameaça|malware|safebrowsing/i.test(titulo)){
-      return 'replaced_safebrowsing';
-    }
-    if(/adulto|parental/i.test(titulo)) return 'replaced_parental';
+    var id = idTituloNativo(titulo);
+    if(id === 'consultas') return 'dns_queries';
+    if(id === 'anuncios') return 'blocked_filtering';
+    if(id === 'ameacas') return 'replaced_safebrowsing';
+    if(id === 'adultos') return 'replaced_parental';
     return null;
   }
 
@@ -634,9 +700,9 @@ SCRIPT = r"""
       var cor = window.getComputedStyle(tituloEl).color;
       if(cor && /^(rgb|#)/.test(cor)) return cor;
     } catch(e) {}
-    if(/anúncio|anuncio|blocked/i.test(titulo)) return '#e03131';
-    if(/ameaça|malware|phishing/i.test(titulo)) return '#f08c00';
-    if(/adult/i.test(titulo)) return '#7048e8';
+    if(idTituloNativo(titulo) === 'anuncios') return '#e03131';
+    if(idTituloNativo(titulo) === 'ameacas') return '#f08c00';
+    if(idTituloNativo(titulo) === 'adultos') return '#7048e8';
     return '#868e96';
   }
 
@@ -1074,31 +1140,31 @@ SCRIPT = r"""
       return true;
     }
     var linhasCpu = [{id: 'med-cpu', texto: '—', tipo: 'valor'},
-       {id: 'med-cpu-sub', texto: 'uso agora', tipo: 'sub', branco: true},
+       {id: 'med-cpu-sub', texto: T.usageNow, tipo: 'sub', branco: true},
        {id: 'med-cpu-temp-detalhe', texto: '', tipo: 'sub',
         branco: true, oculto: true}];
     var linhasRam = [{id: 'med-ram', texto: '—', tipo: 'valor'},
-       {id: 'med-ram-sub', texto: 'consumo do AdGuard', tipo: 'sub'}];
+       {id: 'med-ram-sub', texto: T.adguardUsage, tipo: 'sub'}];
     function linhasBanda(suf){
       return [{id: 'med-banda-' + suf + '-entrada',
-        texto: 'Entrada ↓ —', total: 'total —', tipo: 'banda'},
+        texto: T.incoming.charAt(0).toUpperCase() + T.incoming.slice(1) + ' ↓ —', total: T.total + ' —', tipo: 'banda'},
        {id: 'med-banda-' + suf + '-saida',
-        texto: 'Saída ↑ —', total: 'total —', tipo: 'banda'}];
+        texto: T.outgoing.charAt(0).toUpperCase() + T.outgoing.slice(1) + ' ↑ —', total: T.total + ' —', tipo: 'banda'}];
     }
-    var cartoes = [['Processador',
+    var cartoes = [[T.processor,
       '<span style="font-size:.68em;letter-spacing:-.04em;line-height:1">' +
-      legenda([['AdGuard', VERDE], ['servidor', AZUL]]) +
+      legenda([['AdGuard', VERDE], [T.server, AZUL]]) +
       '<span id="med-cpu-temp-legenda" style="display:none">' +
       ' <span style="color:' + LARANJA + '">■</span> ' +
       'temp. <span id="med-cpu-temp-valor" ' +
       'style="margin-left:.35rem;font-size:.95rem;line-height:1;font-weight:700;color:' + LARANJA + '"></span></span>' +
       '</span>',
       'med-grafico-cpu', linhasCpu, 38],
-     ['Memória RAM', legenda([['AdGuard', VERDE]]),
+     [T.memory + (IDIOMA === 'pt-br' ? '' : ' RAM'), legenda([['AdGuard', VERDE]]),
       'med-grafico-ram', linhasRam]];
     DNS_CARDS.forEach(function(d){
       cartoes.push([d.nome,
-        legenda([['entrada', VERDE], ['saída', AZUL]]),
+        legenda([[T.incoming, VERDE], [T.outgoing, AZUL]]),
         'med-grafico-' + d.id, linhasBanda(d.id)]);
     });
     cartoes.forEach(function(c){
@@ -1271,7 +1337,7 @@ SCRIPT = r"""
       .then(function(m){
         if(!m) return;
         por('med-cpu', m.cpu);
-        por('med-cpu-sub', 'AdGuard agora · servidor ' + (m.cpu_srv || '—'));
+        por('med-cpu-sub', tr('cpuNow', {v: m.cpu_srv || '—'}));
         ultimasSeriesCpu = [
           {dados: m.hist_cpu, cor: VERDE, passo: 1,
            faixa: [0, 20]},
@@ -1279,7 +1345,7 @@ SCRIPT = r"""
            faixa: [0, 20]}];
         aplicarTemperatura(m.temperature || {});
         por('med-ram', m.ram);
-        por('med-ram-sub', 'AdGuard · servidor ' + (m.ram_srv || '—'));
+        por('med-ram-sub', 'AdGuard · ' + T.server + ' ' + (m.ram_srv || '—'));
         desenhar('med-grafico-ram', [
           {dados: m.hist_ram, cor: VERDE, passo: 1}], 16,
           {janelaTempo: 360});
@@ -1287,13 +1353,13 @@ SCRIPT = r"""
           var suf = cartao.id;
           var d = (m.dns || {})[suf] || {};
           por('med-banda-' + suf + '-entrada',
-              'Entrada ↓ ' + (d.rate_down_fmt || '—'));
+              T.incoming.charAt(0).toUpperCase() + T.incoming.slice(1) + ' ↓ ' + (d.rate_down_fmt || '—'));
           por('med-banda-' + suf + '-entrada-total',
-              'total ' + (d.total_down_fmt || '—'));
+              T.total + ' ' + (d.total_down_fmt || '—'));
           por('med-banda-' + suf + '-saida',
-              'Saída ↑ ' + (d.rate_up_fmt || '—'));
+              T.outgoing.charAt(0).toUpperCase() + T.outgoing.slice(1) + ' ↑ ' + (d.rate_up_fmt || '—'));
           por('med-banda-' + suf + '-saida-total',
-              'total ' + (d.total_up_fmt || '—'));
+              T.total + ' ' + (d.total_up_fmt || '—'));
           desenhar('med-grafico-' + suf, [
             {dados: d.hist_down, cor: VERDE, passo: 1},
             {dados: d.hist_up, cor: AZUL, passo: 1}], 0,
@@ -1312,13 +1378,13 @@ SCRIPT = r"""
      'DNS 1 · <ip>'}, ...] — injected by the proxy at serve time. */
   var DNS_CARDS = __DNS_CARDS_JSON__;
   var CARDS_TAM = [
-    {id: 'processador', nome: 'Processador'},
-    {id: 'memoria', nome: 'Memória RAM'}
+    {id: 'processador', nome: T.processor},
+    {id: 'memoria', nome: T.memory + (IDIOMA === 'pt-br' ? '' : ' RAM')}
   ].concat(DNS_CARDS).concat([
-    {id: 'consultas', nome: 'Consultas de DNS'},
-    {id: 'anuncios', nome: 'Anúncios bloqueados'},
-    {id: 'ameacas', nome: 'Ameaças bloqueadas'},
-    {id: 'adultos', nome: 'Bloqueado sites adultos'}
+    {id: 'consultas', nome: T.queries},
+    {id: 'anuncios', nome: T.adsBlocked},
+    {id: 'ameacas', nome: T.threatsBlocked},
+    {id: 'adultos', nome: T.adultBlocked}
   ]);
   var ALT_PADRAO = 108, ALT_MIN = 70, ALT_MAX = 300;
   var LAR_MIN = 120, LAR_MAX = 600;
@@ -1334,11 +1400,7 @@ SCRIPT = r"""
     for(var i = 0; i < CARDS_TAM.length; i++){
       if(CARDS_TAM[i].nome === t) return CARDS_TAM[i].id;
     }
-    if(/consultas|dns\s*queries/i.test(t)) return 'consultas';
-    if(/anúncio|anuncio/i.test(t)) return 'anuncios';
-    if(/ameaça|malware/i.test(t)) return 'ameacas';
-    if(/adulto|parental/i.test(t)) return 'adultos';
-    return null;
+    return idTituloNativo(t);
   }
 
   /* Aplica largura/altura salvas, card a card, sem bagunçar a
@@ -1546,10 +1608,11 @@ SCRIPT = r"""
      fallback p/ achar o contêiner de conteúdo da tela
      (v22). NÃO insere item no menu principal (v23). */
   function acharMenusLaterais(){
-    var titulosMenu = ['Painel', 'Configurações', 'Filtros',
-      'Registro de consultas', 'Guia de configuração'];
-    var guias = folhasComTexto('Guia de configuração');
-    if(!guias.length) guias = folhasComTexto('Guia');
+    var titulosMenu = MENU_NATIVO;
+    var guias = [];
+    GUIAS_NATIVO.forEach(function(t){
+      guias = guias.concat(folhasComTexto(t));
+    });
     var achados = [];
     for(var g = 0; g < guias.length; g++){
       var nav = ancestral(guias[g], function(el){
@@ -1587,7 +1650,7 @@ SCRIPT = r"""
     var sair = document.getElementById &&
       document.getElementById('sign_out');
     if(!sair){
-      var folhas = folhasComTexto('Sair');
+      var folhas = []; SAIR_NATIVO.forEach(function(t){ folhas = folhas.concat(folhasComTexto(t)); });
       sair = folhas.length ? ancestral(folhas[0], function(el){
         return el.tagName === 'A';
       }) : null;
@@ -1657,13 +1720,13 @@ SCRIPT = r"""
     folhas.forEach(function(el){
       var t = (el.textContent || '').trim();
       if(!t) return;
-      if(!trocado){ el.textContent = 'Alteração de card'; trocado = true;
+      if(!trocado){ el.textContent = T.cardSize; trocado = true;
                     estiloVisivel(el); }
       else el.textContent = '';
     });
     if(!trocado){
       var s = document.createElement('span');
-      s.textContent = 'Alteração de card';
+      s.textContent = T.cardSize;
       estiloVisivel(s);
       item.appendChild(s);
     }
@@ -1769,7 +1832,7 @@ SCRIPT = r"""
       }
       item = prepararClone(cloneProfundo(ramoDhcp),
                            'reference-card-category-config');
-      tirarAtivo(item, ramoDoTexto('Geral'));
+      tirarAtivo(item, ramoDoTexto('Geral') || ramoDoTexto('General'));
       if(proximo) pai.insertBefore(item, proximo);
       else pai.appendChild(item);
     });
@@ -2116,16 +2179,14 @@ SCRIPT = r"""
     caixa.style.boxSizing = 'border-box';
     tela.appendChild(caixa);
     var h = document.createElement('h2');
-    h.textContent = 'Alteração de card';
+    h.textContent = T.cardSize;
     h.style.margin = '0 0 12px';
     h.style.fontSize = '1.75rem';
     h.style.fontWeight = '600';
     caixa.appendChild(h);
     var nota = document.createElement('p');
-    nota.textContent = 'Largura e altura de cada card, separadamente. ' +
-      'Altura entre ' + ALT_MIN + ' e ' + ALT_MAX + ' px, largura entre ' +
-      LAR_MIN + ' e ' + LAR_MAX + ' px. Padrão: altura ' + ALT_PADRAO +
-      ' px e largura da coluna.';
+    nota.textContent = tr('note', {amin: ALT_MIN, amax: ALT_MAX,
+      lmin: LAR_MIN, lmax: LAR_MAX, adef: ALT_PADRAO});
     caixa.appendChild(nota);
     CARDS_TAM.forEach(function(card){
       var tam = tamanhos[card.id] || {};
@@ -2139,12 +2200,12 @@ SCRIPT = r"""
       nome.style.marginBottom = '6px';
       bloco.appendChild(nome);
       var rotL = document.createElement('label');
-      rotL.textContent = 'Largura (px)';
+      rotL.textContent = T.width;
       rotL.appendChild(campoNumero('tam-' + card.id + '-largura',
         tam.largura || larguraColuna || ''));
       bloco.appendChild(rotL);
       var rotA = document.createElement('label');
-      rotA.textContent = 'Altura (px)';
+      rotA.textContent = T.height;
       rotA.style.marginLeft = '18px';
       rotA.appendChild(campoNumero('tam-' + card.id + '-altura',
         tam.altura || ALT_PADRAO));
@@ -2171,7 +2232,7 @@ SCRIPT = r"""
       caixa.appendChild(b);
       return b;
     }
-    botao('Salvar', function(){
+    botao(T.save, function(){
       medirLarguraColuna();
       var novos = {};
       for(var i = 0; i < CARDS_TAM.length; i++){
@@ -2181,13 +2242,13 @@ SCRIPT = r"""
         var vLar = lar && lar.value !== '' ? parseInt(lar.value, 10) : null;
         var vAlt = alt && alt.value !== '' ? parseInt(alt.value, 10) : null;
         if(vLar !== null && (isNaN(vLar) || vLar < LAR_MIN || vLar > LAR_MAX)){
-          msg.textContent = 'Aviso: largura de "' + card.nome +
-            '" fora do limite (' + LAR_MIN + ' a ' + LAR_MAX + ' px).';
+          msg.textContent = tr('warnWidth', {name: card.nome,
+            min: LAR_MIN, max: LAR_MAX});
           return;
         }
         if(vAlt !== null && (isNaN(vAlt) || vAlt < ALT_MIN || vAlt > ALT_MAX)){
-          msg.textContent = 'Aviso: altura de "' + card.nome +
-            '" fora do limite (' + ALT_MIN + ' a ' + ALT_MAX + ' px).';
+          msg.textContent = tr('warnHeight', {name: card.nome,
+            min: ALT_MIN, max: ALT_MAX});
           return;
         }
         var entrada = {};
@@ -2201,36 +2262,35 @@ SCRIPT = r"""
         body: JSON.stringify({tamanhos: novos})
       }).then(function(r){ return r.ok ? r.json() : null; })
         .then(function(d){
-          if(!d){ msg.textContent = 'Não salvou. Confere se está logado.'; return; }
+          if(!d){ msg.textContent = T.saveFailLogin; return; }
           tamanhos = d.tamanhos || novos;
           camposCardEditados = false;
           aplicarTamanhos();
           sincronizarCamposTamanhos(true);
-          msg.textContent = 'Salvo! Vale na página inicial e em qualquer aparelho.';
+          msg.textContent = T.saved;
         }).catch(function(){
-          msg.textContent = 'Não salvou. Tenta de novo.';
+          msg.textContent = T.saveFailRetry;
         });
     });
-    botao('Voltar ao padrão', function(){
+    botao(T.reset, function(){
       fetch('/__card-sizes', {
         method: 'POST', credentials: 'same-origin',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({reset: true})
       }).then(function(r){ return r.ok ? r.json() : null; })
         .then(function(d){
-          if(!d){ msg.textContent = 'Não voltou ao padrão.'; return; }
+          if(!d){ msg.textContent = T.resetFail; return; }
           tamanhos = {};
           camposCardEditados = false;
           sincronizarCamposTamanhos(true);
           aplicarTamanhos();
           equalizar();
-          msg.textContent = 'Voltou ao padrão: altura ' + ALT_PADRAO +
-            ' px e largura da coluna em todos.';
+          msg.textContent = tr('resetDone', {adef: ALT_PADRAO});
         }).catch(function(){
-          msg.textContent = 'Não voltou ao padrão.';
+          msg.textContent = T.resetFail;
         });
     });
-    botao('Voltar', function(){
+    botao(T.back, function(){
       fecharTelaCard();
       try {
         if(window.location &&
